@@ -1,14 +1,14 @@
 # 2026 Streaming Video Understanding Papers by Direction
 
-Generated at: 2026-11-24T10:39:24
+Generated at: 2026-11-25T09:29:51
 
-Total papers: 168
+Total papers: 170
 
 ## Category Summary
 
 | Direction | Count |
 |---|---:|
-| Memory & KV-Cache | 89 |
+| Memory & KV-Cache | 91 |
 | Reasoning & Agents | 52 |
 | Efficiency & Compression | 15 |
 | Benchmarks & Evaluation | 4 |
@@ -20,6 +20,8 @@ Total papers: 168
 
 | Date | Paper | Link | Brief |
 |---|---|---|---|
+| 2026-11-24 | Visual-State Graph Memory for Streaming Video Understanding | [arXiv](https://arxiv.org/abs/2611.32369) | In streaming video understanding, the evidence needed to answer a question may have already left the recent-frame win... |
+| 2026-11-24 | Dreamcatcher: Remembering What Surprises a World Model in Video Streams | [arXiv](https://arxiv.org/abs/2611.31765) | As live video streams grow longer, repeatedly encoding and processing their full histories becomes increasingly costly. |
 | 2026-11-19 | EgoWitness: Benchmarking Instance-Level Spatial Memory and Reasoning in Egocentric Video Streams | [arXiv](https://arxiv.org/abs/2611.25849) | Recalling where and when an object was last seen and who saw it requires recognizing it across days and people. |
 | 2026-11-19 | KeyMem: Temporal Occupancy Control for Robust Streaming VideoLLM Memory | [arXiv](https://arxiv.org/abs/2611.25649) | Streaming VideoLLMs retain a bounded cache of visual tokens. |
 | 2026-11-18 | Look Closer, Look Back, or Wait for Agentic Streaming Video Understanding | [arXiv](https://arxiv.org/abs/2611.24267) | Streaming video models must answer questions about a live video under strict memory and latency limits. |
