@@ -1,15 +1,15 @@
 # 2026 Streaming Video Understanding Papers by Direction
 
-Generated at: 2026-12-01T16:58:27
+Generated at: 2026-12-02T22:20:52
 
-Total papers: 175
+Total papers: 177
 
 ## Category Summary
 
 | Direction | Count |
 |---|---:|
-| Memory & KV-Cache | 100 |
-| Reasoning & Agents | 49 |
+| Memory & KV-Cache | 101 |
+| Reasoning & Agents | 50 |
 | Efficiency & Compression | 14 |
 | Benchmarks & Evaluation | 4 |
 | Video QA / Query | 4 |
@@ -20,6 +20,7 @@ Total papers: 175
 
 | Date | Paper | Link | Brief |
 |---|---|---|---|
+| 2026-12-01 | Recall Before Glimpse: A Memory-based Device-Cloud Collaborative System for Online Video Understanding on Mobile Devices | [arXiv](https://arxiv.org/abs/2612.01295) | Video Large Language Models (VideoLLMs) have demonstrated strong capabilities in online video understanding tasks and... |
 | 2026-11-30 | Dynamics-Claw: Harnessing Streaming Video in the Physical 4D World | [arXiv](https://arxiv.org/abs/2611.41695) | Understanding a physical scene from streaming egocentric video requires following how objects are handled, moved, and... |
 | 2026-11-30 | ReSQue: Representative Surrogate Query for Streaming Video KV Cache Compression | [arXiv](https://arxiv.org/abs/2611.41446) | Streaming video understanding requires multimodal large language models (MLLMs) to compress growing KV caches before... |
 | 2026-11-29 | SCROLL: Lightweight Visual Indexing for On-Demand Evidence Exploration for Streaming Video Understanding | [arXiv](https://arxiv.org/abs/2611.39323) | Streaming video understanding seeks to answer questions about unfolding video streams, including events observed long... |
@@ -125,6 +126,8 @@ Total papers: 175
 
 | Date | Paper | Link | Brief |
 |---|---|---|---|
+| 2026-12-01 | Sage-Interaction, an Omni Interaction Model with Agentic Task Delegation | [arXiv](https://arxiv.org/abs/2612.02084) | Assistants for everyday life and scientific work must engage with users in real time while carrying out tasks that ca... |
+| 2026-12-01 | Proact-VL2: Reinforcement Learning for Open-Ended Proactive Real-Time Streaming Interaction | [arXiv](https://arxiv.org/abs/2612.01017) | As AI companions increasingly participate in shared interactive experiences, such as co-watching and commenting on a... |
 | 2026-11-30 | StreamDR: Benchmarking Deep Research on Streaming Video | [arXiv](https://arxiv.org/abs/2611.41405) | Multimodal deep research has progressed from images to offline videos, with the complete visual input before a questi... |
 | 2026-11-27 | Self-Supervised On-Policy Distillation for Omni-Modal Video Captioning | [arXiv](https://arxiv.org/abs/2611.36990) | Video captioning directly reflects a Video Large Language Model's perception, making caption fidelity a strong proxy... |
 | 2026-11-26 | StreamWeave: Curating Multi-Timescale Visual Evidence for Streaming Video Understanding | [arXiv](https://arxiv.org/abs/2611.35833) | Multimodal large language models have advanced offline video understanding, but streaming video systems must answer q... |
@@ -158,7 +161,6 @@ Total papers: 175
 | 2026-08-11 | Ex-Omni-2D: Expressive Omni-Modal Dialogue Models with Native Visual Presence | [arXiv](https://arxiv.org/abs/2608.10720) | Omni-modal dialogue models can understand multimodal inputs and synthesize spoken replies, but a spoken answer still... |
 | 2026-08-05 | LAVE: Latent Visual Evidence-Enhanced Planning for Video Tool-use Agents | [arXiv](https://arxiv.org/abs/2608.07585) | Long-video understanding requires models to efficiently acquire and reuse sparse visual evidence from long and redund... |
 | 2026-08-04 | UniGD: A Unified Generative-Discriminative Framework for Industrial Retrieval | [arXiv](https://arxiv.org/abs/2608.03150) | Generative retrieval (GR) is a promising paradigm for industrial search advertising, yet its deployment is constraine... |
-| 2026-08-04 | Qwen-3D: A Generalist 3D Vision-Language Model for Spatial Understanding | [arXiv](https://arxiv.org/abs/2608.02980) | Large Multimodal Models (LMMs) have achieved remarkable success on images and short videos, yet scaling them to long... |
 | 2026-06-10 | From Content to Knowledge: Lightning Fast Long-Video Understanding with Neural Knowledge Representations | [arXiv](https://arxiv.org/abs/2606.11913) | We propose a new paradigm for long video understanding by treating a long video as a Neural Knowledge Representation... |
 | 2026-06-08 | From Senses to Decisions: The Information Flow of Auditory and Visual Perception in Multimodal LLMs | [arXiv](https://arxiv.org/abs/2606.10147) | Multimodal Large Language Models (MLLMs) can listen and see, but how do audio and visual signals actually travel thro... |
 | 2026-06-05 | Don't Pause: Streaming Video-Language Synchrony for Online Video Understanding | [arXiv](https://arxiv.org/abs/2606.06991) | Online Video Large Language Models (Video-LLMs) have advanced toward seamless human-AI interaction through frame-by-f... |
