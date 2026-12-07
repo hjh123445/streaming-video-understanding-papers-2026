@@ -1,14 +1,14 @@
 # 2026 Streaming Video Understanding Papers by Direction
 
-Generated at: 2026-12-06T08:30:13
+Generated at: 2026-12-07T09:23:13
 
-Total papers: 180
+Total papers: 183
 
 ## Category Summary
 
 | Direction | Count |
 |---|---:|
-| Memory & KV-Cache | 104 |
+| Memory & KV-Cache | 107 |
 | Reasoning & Agents | 50 |
 | Efficiency & Compression | 14 |
 | Benchmarks & Evaluation | 4 |
@@ -19,6 +19,9 @@ Total papers: 180
 
 | Date | Paper | Link | Brief |
 |---|---|---|---|
+| 2026-12-04 | PIVOT: A Unified Agentic Framework for Streaming Long-Video Understanding | [arXiv](https://arxiv.org/abs/2612.07981) | Streaming long-video understanding is a realistic setting for always-on video assistants, where visual input arrives... |
+| 2026-12-04 | EMG: Towards Expressive and Open-World Multimodal Scene Graph Generation | [arXiv](https://arxiv.org/abs/2612.07782) | Traditional video scene graphs remain largely constrained to single visual modality with close-world, low-level visua... |
+| 2026-12-04 | ReMind: Selective Memory Access for Streaming Video Understanding | [arXiv](https://arxiv.org/abs/2612.07124) | Streaming video understanding requires vision-language models (VLMs) to interpret continuous video streams in real ti... |
 | 2026-12-03 | REMAIN: Remembering Past the Context in Streaming Egocentric Video | [arXiv](https://arxiv.org/abs/2612.05562) | Streaming video understanding faces a fundamental trade-off between memory efficiency and long-horizon retention. |
 | 2026-12-03 | Act like Humans: Building Proactive Response Ability of Video Multimodal Large Language Models via Training-free Information Estimation | [arXiv](https://arxiv.org/abs/2612.05289) | How to make multimodal large language models (MLLMs) act like humans in online video interaction remains a daunting c... |
 | 2026-12-03 | CoTAC: Codec-Prior-Guided Token Triage and Compression for Streaming Video Understanding | [arXiv](https://arxiv.org/abs/2612.05248) | Multimodal large language models (MLLMs) have made substantial progress in video understanding. |
@@ -128,6 +131,7 @@ Total papers: 180
 
 | Date | Paper | Link | Brief |
 |---|---|---|---|
+| 2026-12-04 | EgoNavFlow: Generative Egocentric Forecasting for Indoor Wayfinding | [arXiv](https://arxiv.org/abs/2612.07645) | Anticipating human movement from first-person observations can support navigation assistance, augmented reality, and... |
 | 2026-12-02 | WatchWeave: Concurrent Proactive Perception and Transactional Action over Streaming Video | [arXiv](https://arxiv.org/abs/2612.03640) | Streaming video assistants must sustain user requests across ongoing observations, intervening questions, and instruc... |
 | 2026-12-01 | Sage-Interaction, an Omni Interaction Model with Agentic Task Delegation | [arXiv](https://arxiv.org/abs/2612.02084) | Assistants for everyday life and scientific work must engage with users in real time while carrying out tasks that ca... |
 | 2026-12-01 | Proact-VL2: Reinforcement Learning for Open-Ended Proactive Real-Time Streaming Interaction | [arXiv](https://arxiv.org/abs/2612.01017) | As AI companions increasingly participate in shared interactive experiences, such as co-watching and commenting on a... |
@@ -161,7 +165,6 @@ Total papers: 180
 | 2026-08-30 | A Data-Driven Multimodal Method for Early Detection of Coordinated Abnormal Behaviors in Live-Streaming Platforms | [arXiv](https://arxiv.org/abs/2609.01649) | With the rapid growth of live-streaming e-commerce and digital marketing, abnormal marketing behaviors have become in... |
 | 2026-08-27 | Emotion Understanding in Streaming Video with Trajectory-Aware Reliability | [arXiv](https://arxiv.org/abs/2608.26786) | Video emotion understanding is commonly studied as an offline classification problem, where the complete video segmen... |
 | 2026-08-24 | Budget-Constrained Embodied Perception: Four Resource Walls and a Pre-Registered Evaluation of Access-Structured Perception on Open Models at less than 31B | [arXiv](https://arxiv.org/abs/2608.22975) | Embodied multimodal agents must answer from growing observation streams under a fixed per-decision token budget. |
-| 2026-08-11 | Ex-Omni-2D: Expressive Omni-Modal Dialogue Models with Native Visual Presence | [arXiv](https://arxiv.org/abs/2608.10720) | Omni-modal dialogue models can understand multimodal inputs and synthesize spoken replies, but a spoken answer still... |
 | 2026-08-05 | LAVE: Latent Visual Evidence-Enhanced Planning for Video Tool-use Agents | [arXiv](https://arxiv.org/abs/2608.07585) | Long-video understanding requires models to efficiently acquire and reuse sparse visual evidence from long and redund... |
 | 2026-06-10 | From Content to Knowledge: Lightning Fast Long-Video Understanding with Neural Knowledge Representations | [arXiv](https://arxiv.org/abs/2606.11913) | We propose a new paradigm for long video understanding by treating a long video as a Neural Knowledge Representation... |
 | 2026-06-08 | From Senses to Decisions: The Information Flow of Auditory and Visual Perception in Multimodal LLMs | [arXiv](https://arxiv.org/abs/2606.10147) | Multimodal Large Language Models (MLLMs) can listen and see, but how do audio and visual signals actually travel thro... |
