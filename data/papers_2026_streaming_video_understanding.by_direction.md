@@ -1,24 +1,27 @@
 # 2026 Streaming Video Understanding Papers by Direction
 
-Generated at: 2026-12-07T09:23:13
+Generated at: 2026-12-08T11:36:41
 
-Total papers: 183
+Total papers: 185
 
 ## Category Summary
 
 | Direction | Count |
 |---|---:|
-| Memory & KV-Cache | 107 |
+| Memory & KV-Cache | 110 |
 | Reasoning & Agents | 50 |
 | Efficiency & Compression | 14 |
-| Benchmarks & Evaluation | 4 |
 | General Streaming Video Understanding | 4 |
 | Video QA / Query | 4 |
+| Benchmarks & Evaluation | 3 |
 
 ## Memory & KV-Cache
 
 | Date | Paper | Link | Brief |
 |---|---|---|---|
+| 2026-12-07 | CausalViT: A Native Causal Vision Encoder at Million-Token Scale | [arXiv](https://arxiv.org/abs/2612.11463) | We introduce CausalViT, a native causal vision encoder that scales to millions of visual tokens under constant histor... |
+| 2026-12-07 | StreamAPD: Self-Improving Offline Video LLMs for Online Interaction via Agentic Policy Distillation | [arXiv](https://arxiv.org/abs/2612.11333) | Video understanding has become a standard capability for mainstream Multimodal Large Language Models (MLLMs), improvi... |
+| 2026-12-07 | Reflective Dual-level Memory-augmented Agent for Long Video Comprehension | [arXiv](https://arxiv.org/abs/2612.10379) | Long video comprehension has emerged as a vital frontier in multimodal intelligence, yet existing Large Multimodal Mo... |
 | 2026-12-04 | PIVOT: A Unified Agentic Framework for Streaming Long-Video Understanding | [arXiv](https://arxiv.org/abs/2612.07981) | Streaming long-video understanding is a realistic setting for always-on video assistants, where visual input arrives... |
 | 2026-12-04 | EMG: Towards Expressive and Open-World Multimodal Scene Graph Generation | [arXiv](https://arxiv.org/abs/2612.07782) | Traditional video scene graphs remain largely constrained to single visual modality with close-world, low-level visua... |
 | 2026-12-04 | ReMind: Selective Memory Access for Streaming Video Understanding | [arXiv](https://arxiv.org/abs/2612.07124) | Streaming video understanding requires vision-language models (VLMs) to interpret continuous video streams in real ti... |
@@ -131,6 +134,9 @@ Total papers: 183
 
 | Date | Paper | Link | Brief |
 |---|---|---|---|
+| 2026-12-07 | LynnReal-Omni 2.0: Scaling Agentic Multimodal Video Models with a Director LLM for 1080p Film Production and World Interaction | [arXiv](https://arxiv.org/abs/2612.11071) | Long-form audiovisual video production requires both narrative planning and fine-grained visual-acoustic synthesis, w... |
+| 2026-12-07 | LiveCPR: A Benchmark and a Runtime Verifier for Time-Critical Proactive Mistake Correction | [arXiv](https://arxiv.org/abs/2612.10144) | Survival after cardiac arrest depends, in part, on how well cardiopulmonary resuscitation (CPR) is performed, so resc... |
+| 2026-12-06 | From Finding to Linking: Benchmarking and Advancing Cross-Long-Video Reasoning for Multimodal LLMs | [arXiv](https://arxiv.org/abs/2612.09789) | Reasoning across multiple long-form videos requires models to find sparse evidence within each video and link related... |
 | 2026-12-04 | EgoNavFlow: Generative Egocentric Forecasting for Indoor Wayfinding | [arXiv](https://arxiv.org/abs/2612.07645) | Anticipating human movement from first-person observations can support navigation assistance, augmented reality, and... |
 | 2026-12-02 | WatchWeave: Concurrent Proactive Perception and Transactional Action over Streaming Video | [arXiv](https://arxiv.org/abs/2612.03640) | Streaming video assistants must sustain user requests across ongoing observations, intervening questions, and instruc... |
 | 2026-12-01 | Sage-Interaction, an Omni Interaction Model with Agentic Task Delegation | [arXiv](https://arxiv.org/abs/2612.02084) | Assistants for everyday life and scientific work must engage with users in real time while carrying out tasks that ca... |
@@ -162,9 +168,6 @@ Total papers: 183
 | 2026-09-11 | LiveProBench: Can Streaming Video Models Really Interact Like Humans? | [arXiv](https://arxiv.org/abs/2609.12658) | Streaming video understanding requires models to process continuous multimodal input while maintaining temporal context. |
 | 2026-09-07 | SAFER-Activities: A Dataset for Smart Assessment of Fall Events and Routine Activities | [arXiv](https://arxiv.org/abs/2609.08038) | Smart healthcare monitoring systems require precise action recognition to ensure well-being and timely intervention i... |
 | 2026-08-31 | DreamX-Creator 1.0: Democratizing Native Audio-Video Generation at 2K Resolution | [arXiv](https://arxiv.org/abs/2608.31106) | Recent video generators often omit audio or synthesize it in a separate stage, limiting reciprocal modeling of visual... |
-| 2026-08-30 | A Data-Driven Multimodal Method for Early Detection of Coordinated Abnormal Behaviors in Live-Streaming Platforms | [arXiv](https://arxiv.org/abs/2609.01649) | With the rapid growth of live-streaming e-commerce and digital marketing, abnormal marketing behaviors have become in... |
-| 2026-08-27 | Emotion Understanding in Streaming Video with Trajectory-Aware Reliability | [arXiv](https://arxiv.org/abs/2608.26786) | Video emotion understanding is commonly studied as an offline classification problem, where the complete video segmen... |
-| 2026-08-24 | Budget-Constrained Embodied Perception: Four Resource Walls and a Pre-Registered Evaluation of Access-Structured Perception on Open Models at less than 31B | [arXiv](https://arxiv.org/abs/2608.22975) | Embodied multimodal agents must answer from growing observation streams under a fixed per-decision token budget. |
 | 2026-08-05 | LAVE: Latent Visual Evidence-Enhanced Planning for Video Tool-use Agents | [arXiv](https://arxiv.org/abs/2608.07585) | Long-video understanding requires models to efficiently acquire and reuse sparse visual evidence from long and redund... |
 | 2026-06-10 | From Content to Knowledge: Lightning Fast Long-Video Understanding with Neural Knowledge Representations | [arXiv](https://arxiv.org/abs/2606.11913) | We propose a new paradigm for long video understanding by treating a long video as a Neural Knowledge Representation... |
 | 2026-06-08 | From Senses to Decisions: The Information Flow of Auditory and Visual Perception in Multimodal LLMs | [arXiv](https://arxiv.org/abs/2606.10147) | Multimodal Large Language Models (MLLMs) can listen and see, but how do audio and visual signals actually travel thro... |
@@ -201,15 +204,6 @@ Total papers: 183
 | 2026-03-23 | Color When It Counts: Grayscale-Guided Online Triggering for Always-On Streaming Video Sensing | [arXiv](https://arxiv.org/abs/2603.22466) | Always-on sensing is essential for next-generation edge/wearable AI systems, yet continuous high-fidelity RGB video c... |
 | 2026-03-01 | Event-Anchored Frame Selection for Effective Long-Video Understanding | [arXiv](https://arxiv.org/abs/2603.00983) | Massive frame redundancy and limited context window make efficient frame selection crucial for long-video understandi... |
 
-## Benchmarks & Evaluation
-
-| Date | Paper | Link | Brief |
-|---|---|---|---|
-| 2026-11-16 | Multimodal Violence Understanding and Temporal Retrieval in Movies with Adaptive Audio-Visual Fusion | [arXiv](https://arxiv.org/abs/2611.28080) | Violence in films and streaming media remains a concern for audience protection and creates substantial workload for... |
-| 2026-09-29 | Salt++: Context-Aligned Post-Training for Few-Step Streaming Multimodal Generation | [arXiv](https://arxiv.org/abs/2609.36995) | Few-step streaming audio--video generation requires both causal modeling and step distillation, yet standard training... |
-| 2026-09-28 | One Sensor, Whole Body - 3D Body Pose from a Single Consumer Earbud IMU | [arXiv](https://arxiv.org/abs/2609.34978) | Consumer earbuds already stream inertial motion data from the head, one of the most widely worn sensor locations on t... |
-| 2026-08-21 | ScoliDetect: Kinematically Aligned Gait-Video Screening for Adolescent Idiopathic Scoliosis with a Structured Clinical Prior | [arXiv](https://arxiv.org/abs/2608.20969) | Multimodal clinical AI is limited by weakly aligned inputs and the absence of domain-specific interpretable represent... |
-
 ## General Streaming Video Understanding
 
 | Date | Paper | Link | Brief |
@@ -227,3 +221,11 @@ Total papers: 183
 | 2026-10-06 | Have I Seen Enough? Frozen Video-Language Models Encode Evidence Readiness | [arXiv](https://arxiv.org/abs/2610.08560) | Streaming video-language models must decide not only what to answer, but whether the evidence needed for the current... |
 | 2026-03-20 | PEARL: Personalized Streaming Video Understanding with Runtime-Defined Concepts | [arXiv](https://arxiv.org/abs/2603.20422) | Unlike humans, who learn new concepts from a continuous visual stream, existing personalized vision-language models (... |
 | 2026-02-18 | ReMoRa: Multimodal Large Language Model based on Refined Motion Representation for Long-Video Understanding | [arXiv](https://arxiv.org/abs/2602.16412) | While multimodal large language models (MLLMs) have shown remarkable success across a wide range of tasks, long-form... |
+
+## Benchmarks & Evaluation
+
+| Date | Paper | Link | Brief |
+|---|---|---|---|
+| 2026-11-16 | Multimodal Violence Understanding and Temporal Retrieval in Movies with Adaptive Audio-Visual Fusion | [arXiv](https://arxiv.org/abs/2611.28080) | Violence in films and streaming media remains a concern for audience protection and creates substantial workload for... |
+| 2026-09-29 | Salt++: Context-Aligned Post-Training for Few-Step Streaming Multimodal Generation | [arXiv](https://arxiv.org/abs/2609.36995) | Few-step streaming audio--video generation requires both causal modeling and step distillation, yet standard training... |
+| 2026-09-28 | One Sensor, Whole Body - 3D Body Pose from a Single Consumer Earbud IMU | [arXiv](https://arxiv.org/abs/2609.34978) | Consumer earbuds already stream inertial motion data from the head, one of the most widely worn sensor locations on t... |
