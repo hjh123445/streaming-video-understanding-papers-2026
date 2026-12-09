@@ -1,17 +1,17 @@
 # 2026 Streaming Video Understanding Papers by Direction
 
-Generated at: 2026-12-08T11:36:41
+Generated at: 2026-12-09T12:17:49
 
-Total papers: 185
+Total papers: 191
 
 ## Category Summary
 
 | Direction | Count |
 |---|---:|
-| Memory & KV-Cache | 110 |
-| Reasoning & Agents | 50 |
-| Efficiency & Compression | 14 |
-| General Streaming Video Understanding | 4 |
+| Memory & KV-Cache | 115 |
+| Reasoning & Agents | 49 |
+| Efficiency & Compression | 15 |
+| General Streaming Video Understanding | 5 |
 | Video QA / Query | 4 |
 | Benchmarks & Evaluation | 3 |
 
@@ -19,6 +19,11 @@ Total papers: 185
 
 | Date | Paper | Link | Brief |
 |---|---|---|---|
+| 2026-12-08 | FoleyStream: Real-Time Streaming Audio Generation for Long Videos | [arXiv](https://arxiv.org/abs/2612.12604) | Both audio and visual modalities are crucial for representing interactive real-world scenarios, with acoustic feedbac... |
+| 2026-12-08 | Long-Term Textual-Visual Memory for Streaming Video Understanding | [arXiv](https://arxiv.org/abs/2612.12581) | Streaming video understanding requires models to retain relevant history from continuously arriving observations unde... |
+| 2026-12-08 | StreamMT-Bench: Benchmarking Multi-Turn Multimodal Dialogue over Long-Horizon Video Streams | [arXiv](https://arxiv.org/abs/2612.12526) | Multimodal assistants are expected to follow ongoing activities and respond to questions as visual and spoken informa... |
+| 2026-12-08 | REVIVE: REVisable Inference-time Visual Event Memory for Streaming Video Understanding | [arXiv](https://arxiv.org/abs/2612.12422) | Streaming video understanding requires models to answer queries at arbitrary times from an ever-growing observed pref... |
+| 2026-12-07 | LAMP: Efficient Online Video Understanding via Read-While-Write KV Cache | [arXiv](https://arxiv.org/abs/2612.12010) | Streaming video understanding requires answering queries at any time as frames arrive, using only observations availa... |
 | 2026-12-07 | CausalViT: A Native Causal Vision Encoder at Million-Token Scale | [arXiv](https://arxiv.org/abs/2612.11463) | We introduce CausalViT, a native causal vision encoder that scales to millions of visual tokens under constant histor... |
 | 2026-12-07 | StreamAPD: Self-Improving Offline Video LLMs for Online Interaction via Agentic Policy Distillation | [arXiv](https://arxiv.org/abs/2612.11333) | Video understanding has become a standard capability for mainstream Multimodal Large Language Models (MLLMs), improvi... |
 | 2026-12-07 | Reflective Dual-level Memory-augmented Agent for Long Video Comprehension | [arXiv](https://arxiv.org/abs/2612.10379) | Long video comprehension has emerged as a vital frontier in multimodal intelligence, yet existing Large Multimodal Mo... |
@@ -167,7 +172,6 @@ Total papers: 185
 | 2026-09-14 | LynnReal-Omni: Native multi-modal Video Generation for Agentic Visual Workflows | [arXiv](https://arxiv.org/abs/2609.15863) | Video diffusion models are stochastic and hard to control: precise content often requires repeated sampling without g... |
 | 2026-09-11 | LiveProBench: Can Streaming Video Models Really Interact Like Humans? | [arXiv](https://arxiv.org/abs/2609.12658) | Streaming video understanding requires models to process continuous multimodal input while maintaining temporal context. |
 | 2026-09-07 | SAFER-Activities: A Dataset for Smart Assessment of Fall Events and Routine Activities | [arXiv](https://arxiv.org/abs/2609.08038) | Smart healthcare monitoring systems require precise action recognition to ensure well-being and timely intervention i... |
-| 2026-08-31 | DreamX-Creator 1.0: Democratizing Native Audio-Video Generation at 2K Resolution | [arXiv](https://arxiv.org/abs/2608.31106) | Recent video generators often omit audio or synthesize it in a separate stage, limiting reciprocal modeling of visual... |
 | 2026-08-05 | LAVE: Latent Visual Evidence-Enhanced Planning for Video Tool-use Agents | [arXiv](https://arxiv.org/abs/2608.07585) | Long-video understanding requires models to efficiently acquire and reuse sparse visual evidence from long and redund... |
 | 2026-06-10 | From Content to Knowledge: Lightning Fast Long-Video Understanding with Neural Knowledge Representations | [arXiv](https://arxiv.org/abs/2606.11913) | We propose a new paradigm for long video understanding by treating a long video as a Neural Knowledge Representation... |
 | 2026-06-08 | From Senses to Decisions: The Information Flow of Auditory and Visual Perception in Multimodal LLMs | [arXiv](https://arxiv.org/abs/2606.10147) | Multimodal Large Language Models (MLLMs) can listen and see, but how do audio and visual signals actually travel thro... |
@@ -189,6 +193,7 @@ Total papers: 185
 
 | Date | Paper | Link | Brief |
 |---|---|---|---|
+| 2026-12-08 | Sparsity for Streaming: Towards Real-Time Video Editing on Minimax-H3 | [arXiv](https://arxiv.org/abs/2612.13358) | Modern video generators built on multimodal diffusion transformers (MMDiTs), such as H3, rely on multimodal attention... |
 | 2026-12-03 | StreamViT-Prune: Causal Token Reduction Inside Vision Transformers for Efficient Streaming Video-LLMs | [arXiv](https://arxiv.org/abs/2612.05508) | Streaming video large language models (Video-LLMs) encode every arriving frame through all ViT layers, making visual... |
 | 2026-11-25 | MoS: Mixture-of-Modality Streaming for Low-Latency Online Video LLM Analytics over Dynamic Networks | [arXiv](https://arxiv.org/abs/2611.33898) | The serving model for next-generation video analytics systems is shifting from traditional task-specific vision model... |
 | 2026-11-04 | Turns Matter: Advancing Streaming Video RL via Turn-Level Credit | [arXiv](https://arxiv.org/abs/2611.06728) | Streaming video understanding requires models to repeatedly decide whether to respond or continue observing. |
@@ -208,6 +213,7 @@ Total papers: 185
 
 | Date | Paper | Link | Brief |
 |---|---|---|---|
+| 2026-12-08 | A Portable Data Collection System with Human Gaze toward Coarse-to-Fine Imitation Learning | [arXiv](https://arxiv.org/abs/2612.12717) | We address the problem of collecting multi-granularity demonstrations for coarse-to-fine imitation learning in roboti... |
 | 2026-12-03 | RoboLINE: Learning Interaction-Aware Navigation from Egocentric Human Videos | [arXiv](https://arxiv.org/abs/2612.06297) | For general-purpose and humanoid robots to be useful in human-centric worlds (e.g., homes, clinics, and offices), the... |
 | 2026-11-20 | Beyond Relevance: An Empirical Study of Multimodal LLMs for Diversity-Aware Recommendation Reranking | [arXiv](https://arxiv.org/abs/2611.28379) | Large language models (LLMs) have emerged as promising rerankers for recommendation, yet most existing approaches rel... |
 | 2026-10-29 | Hierarchical Step Decomposition for Training-free Online Video Step Grounding | [arXiv](https://arxiv.org/abs/2610.40153) | Given a set of procedural steps, Video Step Grounding (VSG) aims to identify which steps occur in a video and localiz... |
