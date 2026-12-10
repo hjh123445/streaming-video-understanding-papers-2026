@@ -1,14 +1,14 @@
 # 2026 Streaming Video Understanding Papers by Direction
 
-Generated at: 2026-12-09T12:17:49
+Generated at: 2026-12-10T15:00:42
 
-Total papers: 191
+Total papers: 193
 
 ## Category Summary
 
 | Direction | Count |
 |---|---:|
-| Memory & KV-Cache | 115 |
+| Memory & KV-Cache | 117 |
 | Reasoning & Agents | 49 |
 | Efficiency & Compression | 15 |
 | General Streaming Video Understanding | 5 |
@@ -19,6 +19,8 @@ Total papers: 191
 
 | Date | Paper | Link | Brief |
 |---|---|---|---|
+| 2026-12-09 | WorldScape 3.0: Reality-Grounded Agentic World Models for Open-Ended Interaction | [arXiv](https://arxiv.org/abs/2612.15307) | Turning a real-world observation or user instruction into a persistent interactive world requires unifying spatial st... |
+| 2026-12-09 | Decoupling Seeking from Reasoning for Streaming Video Understanding | [arXiv](https://arxiv.org/abs/2612.14518) | A streaming video assistant must answer questions about the past (reactive queries) and respond when a certain event... |
 | 2026-12-08 | FoleyStream: Real-Time Streaming Audio Generation for Long Videos | [arXiv](https://arxiv.org/abs/2612.12604) | Both audio and visual modalities are crucial for representing interactive real-world scenarios, with acoustic feedbac... |
 | 2026-12-08 | Long-Term Textual-Visual Memory for Streaming Video Understanding | [arXiv](https://arxiv.org/abs/2612.12581) | Streaming video understanding requires models to retain relevant history from continuously arriving observations unde... |
 | 2026-12-08 | StreamMT-Bench: Benchmarking Multi-Turn Multimodal Dialogue over Long-Horizon Video Streams | [arXiv](https://arxiv.org/abs/2612.12526) | Multimodal assistants are expected to follow ongoing activities and respond to questions as visual and spoken informa... |
