@@ -1,8 +1,8 @@
 # 2026 Streaming Video Understanding Papers by Direction
 
-Generated at: 2026-12-10T15:00:42
+Generated at: 2026-12-11T16:02:33
 
-Total papers: 193
+Total papers: 195
 
 ## Category Summary
 
@@ -10,15 +10,16 @@ Total papers: 193
 |---|---:|
 | Memory & KV-Cache | 117 |
 | Reasoning & Agents | 49 |
-| Efficiency & Compression | 15 |
+| Efficiency & Compression | 16 |
 | General Streaming Video Understanding | 5 |
-| Video QA / Query | 4 |
+| Video QA / Query | 5 |
 | Benchmarks & Evaluation | 3 |
 
 ## Memory & KV-Cache
 
 | Date | Paper | Link | Brief |
 |---|---|---|---|
+| 2026-12-10 | EfficientStream: Towards Real-Time Streaming Video Understanding on Mobile Devices | [arXiv](https://arxiv.org/abs/2612.17232) | A video assistant on a phone or smart glasses must keep pace with the camera, retrieve events from long ago, and spea... |
 | 2026-12-09 | WorldScape 3.0: Reality-Grounded Agentic World Models for Open-Ended Interaction | [arXiv](https://arxiv.org/abs/2612.15307) | Turning a real-world observation or user instruction into a persistent interactive world requires unifying spatial st... |
 | 2026-12-09 | Decoupling Seeking from Reasoning for Streaming Video Understanding | [arXiv](https://arxiv.org/abs/2612.14518) | A streaming video assistant must answer questions about the past (reactive queries) and respond when a certain event... |
 | 2026-12-08 | FoleyStream: Real-Time Streaming Audio Generation for Long Videos | [arXiv](https://arxiv.org/abs/2612.12604) | Both audio and visual modalities are crucial for representing interactive real-world scenarios, with acoustic feedbac... |
@@ -82,7 +83,6 @@ Total papers: 193
 | 2026-09-26 | KeyRec: Bounded Visual Memory for Streaming and Long-Video Understanding | [arXiv](https://arxiv.org/abs/2609.32182) | Vision-language models are increasingly used to understand long videos and continuous streams. |
 | 2026-09-20 | PREM: Prefix-Steered Recurrent Memory for Long-Video Understanding | [arXiv](https://arxiv.org/abs/2609.23601) | Long-video understanding must capture transient visual evidence under strict token budgets, yet existing methods comp... |
 | 2026-09-16 | SemABR: Measuring Video Semantic Fidelity with Multimodal LLMs for Adaptive Bitrate Streaming | [arXiv](https://arxiv.org/abs/2609.18075) | Conventional video metrics such as PSNR, SSIM, and VMAF measure visual distortion or perceptual quality, but they do... |
-| 2026-09-06 | Companion-style QA Assistance in Ego-Vision | [arXiv](https://arxiv.org/abs/2609.06721) | AI companions are envisioned as always-on assistants that support users in daily life. |
 | 2026-09-03 | Beyond Retrieval: Progressive Latent Memory Evolution for Streaming Video Understanding | [arXiv](https://arxiv.org/abs/2609.04131) | Streaming video understanding requires multimodal large language models (MLLMs) to process continuous visual inputs a... |
 | 2026-09-03 | CoFiE: Coarse-to-Fine Evidence Selection for Efficient Streaming Video Understanding | [arXiv](https://arxiv.org/abs/2609.03675) | Streaming video understanding requires Vision Language Models (VLLMs) to process growing video streams and answer use... |
 | 2026-09-02 | ShallowStream: Index Shallow then Answer Deep for Streaming Video Understanding | [arXiv](https://arxiv.org/abs/2609.02780) | Streaming video understanding is a critical capability for real-world applications, including embodied intelligence,... |
@@ -134,7 +134,7 @@ Total papers: 193
 | 2026-02-17 | EventMemAgent: Hierarchical Event-Centric Memory for Online Video Understanding with Adaptive Tool Use | [arXiv](https://arxiv.org/abs/2602.15329) | Online video understanding requires models to perform continuous perception and long-range reasoning within potential... |
 | 2026-02-09 | Vista: Scene-Aware Optimization for Streaming Video Question Answering under Post-Hoc Queries | [arXiv](https://arxiv.org/abs/2602.08448) | Streaming video question answering (Streaming Video QA) poses distinct challenges for multimodal large language model... |
 | 2026-02-02 | FreshMem: Brain-Inspired Frequency-Space Hybrid Memory for Streaming Video Understanding | [arXiv](https://arxiv.org/abs/2602.01683) | Transitioning Multimodal Large Language Models (MLLMs) from offline to online streaming video understanding is essent... |
-| 2026-01-22 | Event-VStream: Event-Driven Real-Time Understanding for Long Video Streams | [arXiv](https://arxiv.org/abs/2601.15655) | Real-time understanding of long video streams remains challenging for multimodal large language models (VLMs) due to... |
+| 2026-01-22 | Event-VStream: Event-Driven Real-Time Understanding for Long Video Streams | [arXiv](https://arxiv.org/abs/2601.15655) | Real-time understanding of long video streams remains challenging for vision-language models (VLMs) due to redundant... |
 | 2026-01-21 | HERMES: KV Cache as Hierarchical Memory for Efficient Streaming Video Understanding | [arXiv](https://arxiv.org/abs/2601.14724) | Recent advancements in Multimodal Large Language Models (MLLMs) have demonstrated significant improvement in offline... |
 
 ## Reasoning & Agents
@@ -195,6 +195,7 @@ Total papers: 193
 
 | Date | Paper | Link | Brief |
 |---|---|---|---|
+| 2026-12-10 | TouchMeter: Grounding Robotic Reward Models in Physical Interaction Events | [arXiv](https://arxiv.org/abs/2612.17163) | Robotic reward models replace task-specific hand-crafted rewards by estimating manipulation progress from observation... |
 | 2026-12-08 | Sparsity for Streaming: Towards Real-Time Video Editing on Minimax-H3 | [arXiv](https://arxiv.org/abs/2612.13358) | Modern video generators built on multimodal diffusion transformers (MMDiTs), such as H3, rely on multimodal attention... |
 | 2026-12-03 | StreamViT-Prune: Causal Token Reduction Inside Vision Transformers for Efficient Streaming Video-LLMs | [arXiv](https://arxiv.org/abs/2612.05508) | Streaming video large language models (Video-LLMs) encode every arriving frame through all ViT layers, making visual... |
 | 2026-11-25 | MoS: Mixture-of-Modality Streaming for Low-Latency Online Video LLM Analytics over Dynamic Networks | [arXiv](https://arxiv.org/abs/2611.33898) | The serving model for next-generation video analytics systems is shifting from traditional task-specific vision model... |
@@ -225,6 +226,7 @@ Total papers: 193
 
 | Date | Paper | Link | Brief |
 |---|---|---|---|
+| 2026-12-10 | Prefix-Aligned Self-Training for Streaming Video Question Answering | [arXiv](https://arxiv.org/abs/2612.16794) | In streaming video question answering, a model may answer confidently before the frames it needs have arrived. |
 | 2026-10-30 | TwinPast: Benchmarking Historical Evidence Use in Streaming Video Understanding with Evidence Contrastive Video Pairs | [arXiv](https://arxiv.org/abs/2610.41983) | High accuracy on streaming video benchmarks does not show that a model uses visual history. |
 | 2026-10-06 | Have I Seen Enough? Frozen Video-Language Models Encode Evidence Readiness | [arXiv](https://arxiv.org/abs/2610.08560) | Streaming video-language models must decide not only what to answer, but whether the evidence needed for the current... |
 | 2026-03-20 | PEARL: Personalized Streaming Video Understanding with Runtime-Defined Concepts | [arXiv](https://arxiv.org/abs/2603.20422) | Unlike humans, who learn new concepts from a continuous visual stream, existing personalized vision-language models (... |
