@@ -1,14 +1,14 @@
 # 2026 Streaming Video Understanding Papers by Direction
 
-Generated at: 2026-12-12T15:19:04
+Generated at: 2026-12-14T15:13:06
 
-Total papers: 195
+Total papers: 196
 
 ## Category Summary
 
 | Direction | Count |
 |---|---:|
-| Memory & KV-Cache | 117 |
+| Memory & KV-Cache | 118 |
 | Reasoning & Agents | 49 |
 | Efficiency & Compression | 16 |
 | General Streaming Video Understanding | 5 |
@@ -19,6 +19,7 @@ Total papers: 195
 
 | Date | Paper | Link | Brief |
 |---|---|---|---|
+| 2026-12-11 | StrataMem: Heterogeneous Memory Abstractions for Efficient Streaming Video Reasoning | [arXiv](https://arxiv.org/abs/2612.18304) | Streaming video reasoning requires interpreting continuously arriving observations while maintaining access to releva... |
 | 2026-12-10 | EfficientStream: Towards Real-Time Streaming Video Understanding on Mobile Devices | [arXiv](https://arxiv.org/abs/2612.17232) | A video assistant on a phone or smart glasses must keep pace with the camera, retrieve events from long ago, and spea... |
 | 2026-12-09 | WorldScape 3.0: Reality-Grounded Agentic World Models for Open-Ended Interaction | [arXiv](https://arxiv.org/abs/2612.15307) | Turning a real-world observation or user instruction into a persistent interactive world requires unifying spatial st... |
 | 2026-12-09 | Decoupling Seeking from Reasoning for Streaming Video Understanding | [arXiv](https://arxiv.org/abs/2612.14518) | A streaming video assistant must answer questions about the past (reactive queries) and respond when a certain event... |
