@@ -1,16 +1,16 @@
 # 2026 Streaming Video Understanding Papers by Direction
 
-Generated at: 2026-12-15T19:59:05
+Generated at: 2026-12-17T06:51:12
 
-Total papers: 196
+Total papers: 199
 
 ## Category Summary
 
 | Direction | Count |
 |---|---:|
-| Memory & KV-Cache | 121 |
-| Reasoning & Agents | 47 |
-| Efficiency & Compression | 15 |
+| Memory & KV-Cache | 122 |
+| Reasoning & Agents | 48 |
+| Efficiency & Compression | 16 |
 | General Streaming Video Understanding | 5 |
 | Video QA / Query | 5 |
 | Benchmarks & Evaluation | 3 |
@@ -19,6 +19,8 @@ Total papers: 196
 
 | Date | Paper | Link | Brief |
 |---|---|---|---|
+| 2026-12-16 | Harmonizing Past and Present: Streaming Video Understanding via Complementary On-Policy Self-Distillation | [arXiv](https://arxiv.org/abs/2612.26075) | Streaming video understanding (SVU) requires multimodal large language models (MLLMs) to answer queries over an unbou... |
+| 2026-12-16 | Watch Continuously, Answer Selectively: Gating VLMs for Proactive Streaming Video Understanding | [arXiv](https://arxiv.org/abs/2612.25971) | Proactive streaming video understanding requires not only recognizing what is happening, but also deciding when the a... |
 | 2026-12-14 | VideoLedger: Index-and-Revisit Memory for Long-Horizon Video Stream Understanding | [arXiv](https://arxiv.org/abs/2612.22519) | Large multimodal models (LMMs) remain limited when reasoning over continuously growing visual histories spanning hour... |
 | 2026-12-13 | SVI-Bench: Evaluating Human-Perceived Interaction Trajectories in Streaming Video Systems | [arXiv](https://arxiv.org/abs/2612.20777) | Users do not experience a streaming vision-language assistant as a collection of isolated responses. |
 | 2026-12-12 | CapKV: Caption-Indexed Sparse Visual KV Memory for Streaming Video Understanding | [arXiv](https://arxiv.org/abs/2612.19683) | Streaming video models must archive past observations before seeing future questions. |
@@ -86,7 +88,6 @@ Total papers: 196
 | 2026-09-28 | EMMA: Event-Driven Multimodal Memory System with Multi-Agent Retrieval | [arXiv](https://arxiv.org/abs/2610.23892) | Long video understanding requires reasoning over hours of content that far exceed the context window of multimodal la... |
 | 2026-09-26 | KeyRec: Bounded Visual Memory for Streaming and Long-Video Understanding | [arXiv](https://arxiv.org/abs/2609.32182) | Vision-language models are increasingly used to understand long videos and continuous streams. |
 | 2026-09-20 | PREM: Prefix-Steered Recurrent Memory for Long-Video Understanding | [arXiv](https://arxiv.org/abs/2609.23601) | Long-video understanding must capture transient visual evidence under strict token budgets, yet existing methods comp... |
-| 2026-09-16 | SemABR: Measuring Video Semantic Fidelity with Multimodal LLMs for Adaptive Bitrate Streaming | [arXiv](https://arxiv.org/abs/2609.18075) | Conventional video metrics such as PSNR, SSIM, and VMAF measure visual distortion or perceptual quality, but they do... |
 | 2026-09-03 | Beyond Retrieval: Progressive Latent Memory Evolution for Streaming Video Understanding | [arXiv](https://arxiv.org/abs/2609.04131) | Streaming video understanding requires multimodal large language models (MLLMs) to process continuous visual inputs a... |
 | 2026-09-03 | CoFiE: Coarse-to-Fine Evidence Selection for Efficient Streaming Video Understanding | [arXiv](https://arxiv.org/abs/2609.03675) | Streaming video understanding requires Vision Language Models (VLLMs) to process growing video streams and answer use... |
 | 2026-09-02 | ShallowStream: Index Shallow then Answer Deep for Streaming Video Understanding | [arXiv](https://arxiv.org/abs/2609.02780) | Streaming video understanding is a critical capability for real-world applications, including embodied intelligence,... |
@@ -145,6 +146,8 @@ Total papers: 196
 
 | Date | Paper | Link | Brief |
 |---|---|---|---|
+| 2026-12-15 | BLIP-Live-MoD: Learning to See Modalities on Demand for Proactive Streaming Video Understanding | [arXiv](https://arxiv.org/abs/2612.23680) | Proactive video understanding models typically operate on fixed visual inputs, overlooking potentially useful informa... |
+| 2026-12-14 | PreSight: Single-Pass Multimodal Pre-Encoding for Fast Multi-Rate Video Coding | [arXiv](https://arxiv.org/abs/2612.23093) | Modern block-based video codecs owe much of their compression efficiency to recursive partition trees and specialized... |
 | 2026-12-07 | LynnReal-Omni 2.0: Scaling Agentic Multimodal Video Models with a Director LLM for 1080p Film Production and World Interaction | [arXiv](https://arxiv.org/abs/2612.11071) | Long-form audiovisual video production requires both narrative planning and fine-grained visual-acoustic synthesis, w... |
 | 2026-12-07 | LiveCPR: A Benchmark and a Runtime Verifier for Time-Critical Proactive Mistake Correction | [arXiv](https://arxiv.org/abs/2612.10144) | Survival after cardiac arrest depends, in part, on how well cardiopulmonary resuscitation (CPR) is performed, so resc... |
 | 2026-12-06 | From Finding to Linking: Benchmarking and Advancing Cross-Long-Video Reasoning for Multimodal LLMs | [arXiv](https://arxiv.org/abs/2612.09789) | Reasoning across multiple long-form videos requires models to find sparse evidence within each video and link related... |
@@ -174,7 +177,6 @@ Total papers: 196
 | 2026-09-28 | FlowAct-R2: Beyond Talking Avatar via Streaming Multimodal References and Proactive Agent Planning | [arXiv](https://arxiv.org/abs/2609.35728) | We present FlowAct-R2, a framework for interactive humanoid video generation that combines continuous multimodal cont... |
 | 2026-09-27 | PARSEE-VAD: Efficient Training-Free Online Video Anomaly Detection via Proposition-Aware Reasoning and Streaming Evidence Escalation | [arXiv](https://arxiv.org/abs/2609.33236) | Training-free online video anomaly detection (VAD) with frozen multimodal language models faces two coupled challenge... |
 | 2026-09-25 | TRACE: Temporal Audit and Condition-aware Evaluation of Streaming Video Understanding | [arXiv](https://arxiv.org/abs/2609.30670) | Streaming video understanding requires models to interpret evidence as it arrives, yet current evaluations often repo... |
-| 2026-09-14 | LynnReal-Omni: Native multi-modal Video Generation for Agentic Visual Workflows | [arXiv](https://arxiv.org/abs/2609.15863) | Video diffusion models are stochastic and hard to control: precise content often requires repeated sampling without g... |
 | 2026-09-11 | LiveProBench: Can Streaming Video Models Really Interact Like Humans? | [arXiv](https://arxiv.org/abs/2609.12658) | Streaming video understanding requires models to process continuous multimodal input while maintaining temporal context. |
 | 2026-08-05 | LAVE: Latent Visual Evidence-Enhanced Planning for Video Tool-use Agents | [arXiv](https://arxiv.org/abs/2608.07585) | Long-video understanding requires models to efficiently acquire and reuse sparse visual evidence from long and redund... |
 | 2026-06-10 | From Content to Knowledge: Lightning Fast Long-Video Understanding with Neural Knowledge Representations | [arXiv](https://arxiv.org/abs/2606.11913) | We propose a new paradigm for long video understanding by treating a long video as a Neural Knowledge Representation... |
@@ -197,6 +199,7 @@ Total papers: 196
 
 | Date | Paper | Link | Brief |
 |---|---|---|---|
+| 2026-12-15 | TileStream: A Codec-Guided Omni Model for Offline and Streaming Video Understanding | [arXiv](https://arxiv.org/abs/2612.24502) | Offline video understanding and streaming interaction require broad temporal coverage, but dense frame tokenization m... |
 | 2026-12-10 | TouchMeter: Grounding Robotic Reward Models in Physical Interaction Events | [arXiv](https://arxiv.org/abs/2612.17163) | Robotic reward models replace task-specific hand-crafted rewards by estimating manipulation progress from observation... |
 | 2026-12-08 | Sparsity for Streaming: Towards Real-Time Video Editing on Minimax-H3 | [arXiv](https://arxiv.org/abs/2612.13358) | Modern video generators built on multimodal diffusion transformers (MMDiTs), such as H3, rely on multimodal attention... |
 | 2026-12-03 | StreamViT-Prune: Causal Token Reduction Inside Vision Transformers for Efficient Streaming Video-LLMs | [arXiv](https://arxiv.org/abs/2612.05508) | Streaming video large language models (Video-LLMs) encode every arriving frame through all ViT layers, making visual... |
