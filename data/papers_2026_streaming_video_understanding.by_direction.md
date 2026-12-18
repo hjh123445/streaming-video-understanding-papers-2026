@@ -1,14 +1,14 @@
 # 2026 Streaming Video Understanding Papers by Direction
 
-Generated at: 2026-12-17T06:51:12
+Generated at: 2026-12-18T06:10:33
 
-Total papers: 199
+Total papers: 201
 
 ## Category Summary
 
 | Direction | Count |
 |---|---:|
-| Memory & KV-Cache | 122 |
+| Memory & KV-Cache | 124 |
 | Reasoning & Agents | 48 |
 | Efficiency & Compression | 16 |
 | General Streaming Video Understanding | 5 |
@@ -19,6 +19,8 @@ Total papers: 199
 
 | Date | Paper | Link | Brief |
 |---|---|---|---|
+| 2026-12-17 | InMem: Your VLM Already Knows What to Remember in Streaming Video | [arXiv](https://arxiv.org/abs/2612.28931) | Streaming video understanding requires retaining visual history before future queries are known and identifying relev... |
+| 2026-12-17 | StreamDelta: Computing Only What Changes in Streaming Video LLMs | [arXiv](https://arxiv.org/abs/2612.28013) | Streaming video LLMs re-encode every frame and prefill every visual token, so an always-on camera costs the same whet... |
 | 2026-12-16 | Harmonizing Past and Present: Streaming Video Understanding via Complementary On-Policy Self-Distillation | [arXiv](https://arxiv.org/abs/2612.26075) | Streaming video understanding (SVU) requires multimodal large language models (MLLMs) to answer queries over an unbou... |
 | 2026-12-16 | Watch Continuously, Answer Selectively: Gating VLMs for Proactive Streaming Video Understanding | [arXiv](https://arxiv.org/abs/2612.25971) | Proactive streaming video understanding requires not only recognizing what is happening, but also deciding when the a... |
 | 2026-12-14 | VideoLedger: Index-and-Revisit Memory for Long-Horizon Video Stream Understanding | [arXiv](https://arxiv.org/abs/2612.22519) | Large multimodal models (LMMs) remain limited when reasoning over continuously growing visual histories spanning hour... |
