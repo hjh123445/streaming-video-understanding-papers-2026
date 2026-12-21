@@ -1,6 +1,6 @@
 # 2026 Streaming Video Understanding Papers by Direction
 
-Generated at: 2026-12-20T05:52:16
+Generated at: 2026-12-21T06:49:14
 
 Total papers: 201
 
@@ -201,6 +201,7 @@ Total papers: 201
 
 | Date | Paper | Link | Brief |
 |---|---|---|---|
+| 2026-12-18 | BabelFish: Decoupled Transport and Buffering for Full-Duplex Multimodal Serving Over Real WANs | [arXiv](https://arxiv.org/abs/2612.30159) | Full-duplex multimodal models simultaneously listen to user speech, observe camera video, and emit spoken responses o... |
 | 2026-12-15 | TileStream: A Codec-Guided Omni Model for Offline and Streaming Video Understanding | [arXiv](https://arxiv.org/abs/2612.24502) | Offline video understanding and streaming interaction require broad temporal coverage, but dense frame tokenization m... |
 | 2026-12-10 | TouchMeter: Grounding Robotic Reward Models in Physical Interaction Events | [arXiv](https://arxiv.org/abs/2612.17163) | Robotic reward models replace task-specific hand-crafted rewards by estimating manipulation progress from observation... |
 | 2026-12-08 | Sparsity for Streaming: Towards Real-Time Video Editing on Minimax-H3 | [arXiv](https://arxiv.org/abs/2612.13358) | Modern video generators built on multimodal diffusion transformers (MMDiTs), such as H3, rely on multimodal attention... |
@@ -209,7 +210,6 @@ Total papers: 201
 | 2026-11-04 | Turns Matter: Advancing Streaming Video RL via Turn-Level Credit | [arXiv](https://arxiv.org/abs/2611.06728) | Streaming video understanding requires models to repeatedly decide whether to respond or continue observing. |
 | 2026-10-22 | KiRoSe: Using Kinematic Data for Efficient Segmentation of Robot Demonstrations | [arXiv](https://arxiv.org/abs/2610.31801) | Segmenting robot demonstration data into disjoint temporal and semantic subsegments is valuable for learning, cleanin... |
 | 2026-10-10 | SPARE: Shared Perception and Adaptive Retrieval of Evidence for Streaming Video Understanding | [arXiv](https://arxiv.org/abs/2610.14671) | Streaming video understanding requires answering questions from the observed video, with evidence drawn from recent o... |
-| 2026-09-23 | Live Assistant: Learning Whether, When, and Whom to Assist in Real-World Live Social Streams | [arXiv](https://arxiv.org/abs/2609.27303) | Livestreams are long-lasting interactive environments where audiovisual content, viewer activity, host behavior, and... |
 | 2026-06-18 | NEST: Narrative Event Structures in Time for Long Video Understanding | [arXiv](https://arxiv.org/abs/2606.19706) | Recent progress in vision-language models has enabled processing of increasingly long video sequences, but handling e... |
 | 2026-05-11 | EvoStreaming: Your Offline Video Model Is a Natively Streaming Assistant | [arXiv](https://arxiv.org/abs/2605.10343) | Streaming video understanding demands more than watching longer videos: assistants must decide when to speak in real... |
 | 2026-05-04 | HIMMEL: Hierarchical Interleaved Multi-stream Motion Encoding for Long Video Understanding | [arXiv](https://arxiv.org/abs/2605.08158) | Long video understanding with multimodal language models suffers from three compounding bottlenecks: heavy decode cos... |
