@@ -1,4 +1,5 @@
 date,title,source,url,brief
+2026-12-22,Video2Commentary-Bench: Can MLLMs Generate Clue-Grounded Commentary from Streaming Sports Videos?,arXiv,https://arxiv.org/abs/2612.37119,"Reliable streaming sports commentary requires models to decide whether, when, and what to say based on visual evidenc..."
 2026-12-21,LiveRefer: Towards Object-Centric Streaming Video Understanding,arXiv,https://arxiv.org/abs/2612.33881,Existing video multimodal large language models typically reason about holistic scenes and events with access to comp...
 2026-12-20,StreamEmo: A Benchmark for Multimodal Streaming Emotion Understanding,arXiv,https://arxiv.org/abs/2612.33139,Understanding human emotions requires leveraging historical context and continuously updating emotional interpretatio...
 2026-12-20,JERA: Judgment-Guided Evidence Routing and Arbitration for Streaming Video Understanding,arXiv,https://arxiv.org/abs/2612.32950,"We propose JERA, a training-free framework for judgment-guided evidence routing and arbitration in streaming video un..."
@@ -118,7 +119,6 @@ date,title,source,url,brief
 2026-09-29,Salt++: Context-Aligned Post-Training for Few-Step Streaming Multimodal Generation,arXiv,https://arxiv.org/abs/2609.36995,"Few-step streaming audio--video generation requires both causal modeling and step distillation, yet standard training..."
 2026-09-29,EGSD: Event-Grounded Self-Distillation for Streaming Video Understanding,arXiv,https://arxiv.org/abs/2609.36803,"Real-time video understanding requires incrementally maintaining a memory of streaming content, and optimizing this r..."
 2026-09-29,MemEvo: Automatic Discovery of Streaming Video Memory Mechanisms,arXiv,https://arxiv.org/abs/2609.36581,Query-agnostic streaming video understanding requires vision-language models to continuously compress an indefinitely...
-2026-09-28,FlowAct-R2: Beyond Talking Avatar via Streaming Multimodal References and Proactive Agent Planning,arXiv,https://arxiv.org/abs/2609.35728,"We present FlowAct-R2, a framework for interactive humanoid video generation that combines continuous multimodal cont..."
 2026-09-28,LLMs are General Asynchronous Agents,arXiv,https://arxiv.org/abs/2609.35427,"Modern LLMs are increasingly capable as autonomous agents, but they follow sequential interaction cycles: read, think..."
 2026-09-28,EMMA: Event-Driven Multimodal Memory System with Multi-Agent Retrieval,arXiv,https://arxiv.org/abs/2610.23892,Long video understanding requires reasoning over hours of content that far exceed the context window of multimodal la...
 2026-09-26,KeyRec: Bounded Visual Memory for Streaming and Long-Video Understanding,arXiv,https://arxiv.org/abs/2609.32182,Vision-language models are increasingly used to understand long videos and continuous streams.

@@ -1,6 +1,6 @@
 # 2026 Streaming Video Understanding Papers by Direction
 
-Generated at: 2026-12-22T07:16:43
+Generated at: 2026-12-23T06:51:58
 
 Total papers: 204
 
@@ -151,6 +151,7 @@ Total papers: 204
 
 | Date | Paper | Link | Brief |
 |---|---|---|---|
+| 2026-12-22 | Video2Commentary-Bench: Can MLLMs Generate Clue-Grounded Commentary from Streaming Sports Videos? | [arXiv](https://arxiv.org/abs/2612.37119) | Reliable streaming sports commentary requires models to decide whether, when, and what to say based on visual evidenc... |
 | 2026-12-15 | BLIP-Live-MoD: Learning to See Modalities on Demand for Proactive Streaming Video Understanding | [arXiv](https://arxiv.org/abs/2612.23680) | Proactive video understanding models typically operate on fixed visual inputs, overlooking potentially useful informa... |
 | 2026-12-14 | PreSight: Single-Pass Multimodal Pre-Encoding for Fast Multi-Rate Video Coding | [arXiv](https://arxiv.org/abs/2612.23093) | Modern block-based video codecs owe much of their compression efficiency to recursive partition trees and specialized... |
 | 2026-12-07 | LynnReal-Omni 2.0: Scaling Agentic Multimodal Video Models with a Director LLM for 1080p Film Production and World Interaction | [arXiv](https://arxiv.org/abs/2612.11071) | Long-form audiovisual video production requires both narrative planning and fine-grained visual-acoustic synthesis, w... |
@@ -179,7 +180,6 @@ Total papers: 204
 | 2026-10-15 | From Perception to Prediction and Intervention: Benchmarking Proactive Video Assistants in Real-Life Scenarios | [arXiv](https://arxiv.org/abs/2610.21568) | Recent multimodal large language models have advanced video understanding, but existing benchmarks mainly evaluate wh... |
 | 2026-10-03 | Rethinking Long-Video Efficiency: A Joint Allocation Perspective on Frames, Pixels, and Front-End Latency | [arXiv](https://arxiv.org/abs/2610.04318) | Efficient long-video understanding with vision-language models (VLMs) is often framed as selecting informative frames... |
 | 2026-09-29 | When to Retrieve, When to Stay: Uncertainty-Aware Temporal Evidence Allocation for Streaming Video-LLMs | [arXiv](https://arxiv.org/abs/2609.37345) | Streaming video understanding requires Video Large Language Models (Video-LLMs) to reason over continuous visual stre... |
-| 2026-09-28 | FlowAct-R2: Beyond Talking Avatar via Streaming Multimodal References and Proactive Agent Planning | [arXiv](https://arxiv.org/abs/2609.35728) | We present FlowAct-R2, a framework for interactive humanoid video generation that combines continuous multimodal cont... |
 | 2026-09-25 | TRACE: Temporal Audit and Condition-aware Evaluation of Streaming Video Understanding | [arXiv](https://arxiv.org/abs/2609.30670) | Streaming video understanding requires models to interpret evidence as it arrives, yet current evaluations often repo... |
 | 2026-09-11 | LiveProBench: Can Streaming Video Models Really Interact Like Humans? | [arXiv](https://arxiv.org/abs/2609.12658) | Streaming video understanding requires models to process continuous multimodal input while maintaining temporal context. |
 | 2026-08-05 | LAVE: Latent Visual Evidence-Enhanced Planning for Video Tool-use Agents | [arXiv](https://arxiv.org/abs/2608.07585) | Long-video understanding requires models to efficiently acquire and reuse sparse visual evidence from long and redund... |
