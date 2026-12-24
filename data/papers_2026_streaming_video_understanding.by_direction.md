@@ -1,24 +1,27 @@
 # 2026 Streaming Video Understanding Papers by Direction
 
-Generated at: 2026-12-23T06:51:58
+Generated at: 2026-12-24T07:00:09
 
-Total papers: 204
+Total papers: 207
 
 ## Category Summary
 
 | Direction | Count |
 |---|---:|
-| Memory & KV-Cache | 127 |
-| Reasoning & Agents | 47 |
+| Memory & KV-Cache | 130 |
+| Reasoning & Agents | 48 |
 | Efficiency & Compression | 16 |
 | Video QA / Query | 7 |
 | General Streaming Video Understanding | 5 |
-| Benchmarks & Evaluation | 2 |
+| Benchmarks & Evaluation | 1 |
 
 ## Memory & KV-Cache
 
 | Date | Paper | Link | Brief |
 |---|---|---|---|
+| 2026-12-23 | Before the Question Arrives: Causal Evidence Budgeting for Streaming Video Understanding | [arXiv](https://arxiv.org/abs/2612.39466) | Streaming video understanding is crucial for AI systems to interpret dynamic environments, yet providing accurate, re... |
+| 2026-12-23 | LLaVA-OneVision-2.5: Towards Codec-Native Full-Frame-Rate Streaming Intelligence | [arXiv](https://arxiv.org/abs/2612.38897) | High-frame-rate visual perception is important for computer-use agents and embodied AI. |
+| 2026-12-23 | Event-ReHead: Event-Aware Head Retrieval and Memory-Augmented Streaming Video Understanding | [arXiv](https://arxiv.org/abs/2612.38729) | Vision Language Models (VLMs) have achieved strong performance in video understanding, while streaming video question... |
 | 2026-12-21 | LiveRefer: Towards Object-Centric Streaming Video Understanding | [arXiv](https://arxiv.org/abs/2612.33881) | Existing video multimodal large language models typically reason about holistic scenes and events with access to comp... |
 | 2026-12-20 | StreamEmo: A Benchmark for Multimodal Streaming Emotion Understanding | [arXiv](https://arxiv.org/abs/2612.33139) | Understanding human emotions requires leveraging historical context and continuously updating emotional interpretatio... |
 | 2026-12-20 | JERA: Judgment-Guided Evidence Routing and Arbitration for Streaming Video Understanding | [arXiv](https://arxiv.org/abs/2612.32950) | We propose JERA, a training-free framework for judgment-guided evidence routing and arbitration in streaming video un... |
@@ -151,6 +154,7 @@ Total papers: 204
 
 | Date | Paper | Link | Brief |
 |---|---|---|---|
+| 2026-12-23 | Imagining: Text-Only Training for Streaming Omni-Modal Interaction | [arXiv](https://arxiv.org/abs/2612.38500) | A streaming omni interaction model (SOIM) processes audio, video, audio-visual, or text input chunk by chunk. |
 | 2026-12-22 | Video2Commentary-Bench: Can MLLMs Generate Clue-Grounded Commentary from Streaming Sports Videos? | [arXiv](https://arxiv.org/abs/2612.37119) | Reliable streaming sports commentary requires models to decide whether, when, and what to say based on visual evidenc... |
 | 2026-12-15 | BLIP-Live-MoD: Learning to See Modalities on Demand for Proactive Streaming Video Understanding | [arXiv](https://arxiv.org/abs/2612.23680) | Proactive video understanding models typically operate on fixed visual inputs, overlooking potentially useful informa... |
 | 2026-12-14 | PreSight: Single-Pass Multimodal Pre-Encoding for Fast Multi-Rate Video Coding | [arXiv](https://arxiv.org/abs/2612.23093) | Modern block-based video codecs owe much of their compression efficiency to recursive partition trees and specialized... |
@@ -247,4 +251,3 @@ Total papers: 204
 | Date | Paper | Link | Brief |
 |---|---|---|---|
 | 2026-11-16 | Multimodal Violence Understanding and Temporal Retrieval in Movies with Adaptive Audio-Visual Fusion | [arXiv](https://arxiv.org/abs/2611.28080) | Violence in films and streaming media remains a concern for audience protection and creates substantial workload for... |
-| 2026-09-29 | Salt++: Context-Aligned Post-Training for Few-Step Streaming Multimodal Generation | [arXiv](https://arxiv.org/abs/2609.36995) | Few-step streaming audio--video generation requires both causal modeling and step distillation, yet standard training... |
