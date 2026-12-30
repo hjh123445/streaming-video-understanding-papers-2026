@@ -1,7 +1,5 @@
 direction,count
-Memory & KV-Cache,132
-Reasoning & Agents,50
-Efficiency & Compression,16
-Video QA / Query,7
-General Streaming Video Understanding,6
-Benchmarks & Evaluation,1
+Memory & KV-Cache,114
+Reasoning & Agents,31
+Efficiency & Compression,12
+Video QA / Query,5
