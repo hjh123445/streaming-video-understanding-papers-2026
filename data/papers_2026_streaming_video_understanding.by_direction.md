@@ -1,24 +1,25 @@
 # 2026 Streaming Video Understanding Papers by Direction
 
-Generated at: 2026-12-31T07:39:07
+Generated at: 2027-01-01T07:50:54
 
-Total papers: 218
+Total papers: 217
 
 ## Category Summary
 
 | Direction | Count |
 |---|---:|
-| Memory & KV-Cache | 134 |
-| Reasoning & Agents | 50 |
+| Memory & KV-Cache | 135 |
+| Reasoning & Agents | 47 |
 | Efficiency & Compression | 18 |
-| General Streaming Video Understanding | 7 |
-| Video QA / Query | 7 |
-| Benchmarks & Evaluation | 2 |
+| General Streaming Video Understanding | 8 |
+| Video QA / Query | 6 |
+| Benchmarks & Evaluation | 3 |
 
 ## Memory & KV-Cache
 
 | Date | Paper | Link | Brief |
 |---|---|---|---|
+| 2026-12-31 | OmniPlex-RL: Context Compaction for Native Omni-Modal Agentic Reinforcement Learning | [arXiv](https://arxiv.org/abs/2612.50992) | Omni-modal agents answer questions from text corpora, knowledge bases, long documents and audio-video streams, readin... |
 | 2026-12-29 | OmniNWM-fast: Real-Time Interactive 4D World Modeling for Autonomous Driving | [arXiv](https://arxiv.org/abs/2612.46525) | Driving world models typically generate video along a single ego trajectory, coupling scene evolution to the observer... |
 | 2026-12-29 | Realtime-Venus-Omni-1.5: Faster Responses, Enhanced Streaming Understanding, and Native Tool Use in Full-Duplex Interaction | [arXiv](https://arxiv.org/abs/2612.45903) | Full-duplex multimodal models allow users and assistants to speak and listen concurrently. |
 | 2026-12-28 | SurgMotion-V2: A Video-Native Paradigm for Hour-Scale Multimodal Surgical Video Understanding | [arXiv](https://arxiv.org/abs/2612.44131) | Surgical videos can span hours. |
@@ -184,10 +185,7 @@ Total papers: 218
 | 2026-10-28 | AskStream: When and What to Ask Proactively under Uncertainty in Streaming Video Understanding | [arXiv](https://arxiv.org/abs/2610.38678) | Recent advances in multimodal large language models have increased interest in interaction paradigms for video unders... |
 | 2026-10-27 | Live-OPSD: On-Policy Self-Distillation for Proactive Streaming Large Video Models | [arXiv](https://arxiv.org/abs/2610.36959) | Streaming multimodal assistants must make response decisions while events are still unfolding. |
 | 2026-10-23 | SyncPro: Synchronous Reasoning and Responding for Proactive Streaming Video Understanding | [arXiv](https://arxiv.org/abs/2610.32132) | Proactive streaming video understanding requires assistants to track unfolding events and respond when a user's reque... |
-| 2026-10-20 | DIVE: Benchmarking Full-Duplex Interaction with Visual Engagement in Continuous Streams | [arXiv](https://arxiv.org/abs/2610.28405) | Recent advances in multimodal large language models (MLLMs) have substantially improved spoken interaction and video... |
 | 2026-10-20 | PACE: Plan, Attend, Check, and Emit for Training-Free Response Timing in Streaming Video Understanding | [arXiv](https://arxiv.org/abs/2610.28323) | Streaming video understanding requires a model to decide not only what to answer but also when to answer. |
-| 2026-10-19 | Focused Omni-Modal GUI Agents | [arXiv](https://arxiv.org/abs/2610.26203) | Graphical User Interface (GUI) agents increasingly act over streaming omni-modal observations spanning screenshots, a... |
-| 2026-10-15 | From Perception to Prediction and Intervention: Benchmarking Proactive Video Assistants in Real-Life Scenarios | [arXiv](https://arxiv.org/abs/2610.21568) | Recent multimodal large language models have advanced video understanding, but existing benchmarks mainly evaluate wh... |
 | 2026-10-03 | Rethinking Long-Video Efficiency: A Joint Allocation Perspective on Frames, Pixels, and Front-End Latency | [arXiv](https://arxiv.org/abs/2610.04318) | Efficient long-video understanding with vision-language models (VLMs) is often framed as selecting informative frames... |
 | 2026-09-29 | When to Retrieve, When to Stay: Uncertainty-Aware Temporal Evidence Allocation for Streaming Video-LLMs | [arXiv](https://arxiv.org/abs/2609.37345) | Streaming video understanding requires Video Large Language Models (Video-LLMs) to reason over continuous visual stre... |
 | 2026-09-25 | TRACE: Temporal Audit and Condition-aware Evaluation of Streaming Video Understanding | [arXiv](https://arxiv.org/abs/2609.30670) | Streaming video understanding requires models to interpret evidence as it arrives, yet current evaluations often repo... |
@@ -236,6 +234,7 @@ Total papers: 218
 
 | Date | Paper | Link | Brief |
 |---|---|---|---|
+| 2026-12-31 | COVE: Concept Vocabulary Evolution for Streaming Continual Visual Instruction Tuning | [arXiv](https://arxiv.org/abs/2612.50699) | Continual Visual Instruction Tuning (CVIT) aims to enable multimodal large language models to continuously acquire ne... |
 | 2026-12-28 | YiMu: Direct Your Avatar in Real Time with Versatile Control | [arXiv](https://arxiv.org/abs/2612.45409) | Interactive video generation requires models to respond to a sequence of control signals while maintaining temporal c... |
 | 2026-12-24 | Contextualized Hypotheses for Real-Time Online Video Anomaly Detection | [arXiv](https://arxiv.org/abs/2612.41140) | Video Anomaly Detection (VAD) in streaming settings must identify rare, open-ended, and scene-dependent events while... |
 | 2026-12-08 | A Portable Data Collection System with Human Gaze toward Coarse-to-Fine Imitation Learning | [arXiv](https://arxiv.org/abs/2612.12717) | We address the problem of collecting multi-granularity demonstrations for coarse-to-fine imitation learning in roboti... |
@@ -252,7 +251,6 @@ Total papers: 218
 | 2026-12-19 | Can Your Large Language Model Play Rock Paper Scissors with You? | [arXiv](https://arxiv.org/abs/2612.31981) | Full-duplex spoken language models can process user speech and generate responses concurrently, but most do not incor... |
 | 2026-12-10 | Prefix-Aligned Self-Training for Streaming Video Question Answering | [arXiv](https://arxiv.org/abs/2612.16794) | In streaming video question answering, a model may answer confidently before the frames it needs have arrived. |
 | 2026-10-30 | TwinPast: Benchmarking Historical Evidence Use in Streaming Video Understanding with Evidence Contrastive Video Pairs | [arXiv](https://arxiv.org/abs/2610.41983) | High accuracy on streaming video benchmarks does not show that a model uses visual history. |
-| 2026-10-06 | Have I Seen Enough? Frozen Video-Language Models Encode Evidence Readiness | [arXiv](https://arxiv.org/abs/2610.08560) | Streaming video-language models must decide not only what to answer, but whether the evidence needed for the current... |
 | 2026-03-20 | PEARL: Personalized Streaming Video Understanding with Runtime-Defined Concepts | [arXiv](https://arxiv.org/abs/2603.20422) | Unlike humans, who learn new concepts from a continuous visual stream, existing personalized vision-language models (... |
 | 2026-02-18 | ReMoRa: Multimodal Large Language Model based on Refined Motion Representation for Long-Video Understanding | [arXiv](https://arxiv.org/abs/2602.16412) | While multimodal large language models (MLLMs) have shown remarkable success across a wide range of tasks, long-form... |
 
@@ -261,4 +259,5 @@ Total papers: 218
 | Date | Paper | Link | Brief |
 |---|---|---|---|
 | 2026-12-29 | VisualFD-27k: Building 27k-Hour Audio-Visual Full-Duplex Dialogue with Streaming Causal Vision-Speech Rollout | [arXiv](https://arxiv.org/abs/2612.46430) | Multimodal assistants are evolving toward full-duplex, omni interaction--seeing, listening, and speaking concurrently. |
+| 2026-12-06 | Beyond One-Sided Likelihoods: Multimodal Conditional Typicality Flows for Causal One-Class Audio-Visual Forensics | [arXiv](https://arxiv.org/abs/2612.09929) | One-class audio-visual forgery detectors typically treat low motion likelihood or weak synchrony as evidence of synth... |
 | 2026-11-16 | Multimodal Violence Understanding and Temporal Retrieval in Movies with Adaptive Audio-Visual Fusion | [arXiv](https://arxiv.org/abs/2611.28080) | Violence in films and streaming media remains a concern for audience protection and creates substantial workload for... |
